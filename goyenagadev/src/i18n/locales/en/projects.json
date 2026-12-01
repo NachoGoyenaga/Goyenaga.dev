@@ -11,6 +11,13 @@
     "institutional": "Institutional"
   },
   "items": {
+    "emprofotos": {
+      "category": "Clients",
+      "client": "Día del Emproísta 2026",
+      "title": "Interactive event photo wall",
+      "summary": "A collaborative gallery where attendees can share event photos and vote for their favorites.",
+      "description": "A photo wall created for Día del Emproísta 2026. Attendees can upload images, browse the gallery, and vote for their favorite photos. Organizers have an administration panel to control photo visibility, review uploads, and manage reports."
+    },
     "cronos": {
       "category": "Development",
       "client": "Cronos",

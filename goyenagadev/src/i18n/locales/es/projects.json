@@ -11,6 +11,13 @@
     "institutional": "Institucional"
   },
   "items": {
+    "emprofotos": {
+      "category": "Clientes",
+      "client": "Día del Emproísta 2026",
+      "title": "Mural de fotos para eventos",
+      "summary": "Una galería participativa para compartir fotos del evento y votar por las favoritas.",
+      "description": "Mural fotográfico creado para el Día del Emproísta 2026. Los asistentes pueden subir imágenes, explorar la galería y votar por sus fotos favoritas. El equipo organizador cuenta con un panel de administración para controlar la visibilidad de las fotos, revisar subidas y gestionar reportes."
+    },
     "cronos": {
       "category": "Desarrollo",
       "client": "Cronos",
