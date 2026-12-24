@@ -19,11 +19,7 @@ export const emprofotosProject = {
     "Supabase",
     "PostgreSQL",
     "Cloudflare R2",
-    "Vercel",
-    "Sharp",
-    "NudeNet",
-    "ONNX Runtime",
-    "NSFWJS",
-    "TensorFlow.js",
+    "Content Moderation"
+
   ],
 };
