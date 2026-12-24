@@ -14,9 +14,9 @@
     "emprofotos": {
       "category": "Clientes",
       "client": "Día del Emproísta 2026",
-      "title": "Mural de fotos para eventos",
-      "summary": "Una galería participativa para compartir fotos del evento y votar por las favoritas.",
-      "description": "Mural fotográfico creado para el Día del Emproísta 2026. Los asistentes pueden subir imágenes, explorar la galería y votar por sus fotos favoritas. El equipo organizador cuenta con un panel de administración para controlar la visibilidad de las fotos, revisar subidas y gestionar reportes."
+      "title": "Emprofotos — Álbum del Día del Emproísta 2026",
+      "summary": "El álbum digital del evento reúne las fotos de los asistentes y la galería oficial del Photobooth.",
+      "description": "Emprofotos se lanzó con éxito para el Día del Emproísta 2026. Los asistentes pudieron subir fotos al mural, explorar la galería, votar por sus favoritas y reportar publicaciones. El Photobooth reunió las fotos de la cámara oficial para verlas y descargarlas en calidad original. Desde un panel privado, la organización pudo publicar las fotos oficiales en lote, gestionar reportes y revisar las subidas que NudeNet o NSFWJS marcaron por posible contenido explícito. Las imágenes se almacenaron en Cloudflare R2 y Supabase (PostgreSQL) guardó los registros de las fotos, los votos y los reportes."
     },
     "cronos": {
       "category": "Desarrollo",

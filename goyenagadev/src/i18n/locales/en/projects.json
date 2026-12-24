@@ -14,9 +14,9 @@
     "emprofotos": {
       "category": "Clients",
       "client": "Día del Emproísta 2026",
-      "title": "Interactive event photo wall",
-      "summary": "A collaborative gallery where attendees can share event photos and vote for their favorites.",
-      "description": "A photo wall created for Día del Emproísta 2026. Attendees can upload images, browse the gallery, and vote for their favorite photos. Organizers have an administration panel to control photo visibility, review uploads, and manage reports."
+      "title": "Emprofotos — Día del Emproísta 2026 photo album",
+      "summary": "The event's digital album brings together photos shared by attendees and the official Photobooth gallery.",
+      "description": "Emprofotos launched successfully for Día del Emproísta 2026. Attendees could upload photos to the wall, browse the gallery, vote for their favorites, and report posts. The Photobooth collected photos from the official camera for viewing and downloading in original quality. From a private dashboard, organizers could publish official photos in batches, manage reports, and review uploads that NudeNet or NSFWJS flagged as potentially explicit. Cloudflare R2 stored the images, and Supabase (PostgreSQL) held photo records, votes, and reports."
     },
     "cronos": {
       "category": "Development",
